@@ -17,7 +17,7 @@ Each repository holds one product's build kit: its recipe in the repository, and
 | Product | Current release | Grade at release | Build kit |
 |---|---|---|---|
 | [Apache Airflow](https://readystack.dev/products/airflow) | [`3.4.0-CE-ubuntu24.04-r6`](https://github.com/readystack-dev/airflow/releases/tag/3.4.0-CE-ubuntu24.04-r6) | A (94%), 2026-12-04 | [readystack-dev/airflow](https://github.com/readystack-dev/airflow) |
-| [Apache CouchDB](https://readystack.dev/products/couchdb) | [`3.5.3-CE-ubuntu24.04-r7`](https://github.com/readystack-dev/couchdb/releases/tag/3.5.3-CE-ubuntu24.04-r7) | A (94%), 2026-12-04 | [readystack-dev/couchdb](https://github.com/readystack-dev/couchdb) |
+| [Apache CouchDB](https://readystack.dev/products/couchdb) | [`3.5.3-CE-ubuntu24.04-r8`](https://github.com/readystack-dev/couchdb/releases/tag/3.5.3-CE-ubuntu24.04-r8) | A (94%), 2026-12-08 | [readystack-dev/couchdb](https://github.com/readystack-dev/couchdb) |
 | [Apache httpd](https://readystack.dev/products/httpd) | [`2.4.71-CE-ubuntu24.04-r8`](https://github.com/readystack-dev/httpd/releases/tag/2.4.71-CE-ubuntu24.04-r8) | A (94%), 2026-12-03 | [readystack-dev/httpd](https://github.com/readystack-dev/httpd) |
 | [Apache Kafka](https://readystack.dev/products/kafka) | [`4.4.0-CE-ubuntu24.04-r11`](https://github.com/readystack-dev/kafka/releases/tag/4.4.0-CE-ubuntu24.04-r11) | A (94%), 2026-12-04 | [readystack-dev/kafka](https://github.com/readystack-dev/kafka) |
 | [Apache Superset](https://readystack.dev/products/superset) | [`6.1.0-CE-ubuntu24.04-r11`](https://github.com/readystack-dev/superset/releases/tag/6.1.0-CE-ubuntu24.04-r11) | A (94%), 2026-12-04 | [readystack-dev/superset](https://github.com/readystack-dev/superset) |
