@@ -118,7 +118,7 @@ Each repository holds one product's build kit: its recipe in the repository, and
 | [Woodpecker](https://readystack.dev/products/woodpecker) | [`v3.21.0-CE-ubuntu24.04-r1`](https://github.com/readystack-dev/woodpecker/releases/tag/v3.21.0-CE-ubuntu24.04-r1) | A (94%), 2026-12-04 | [readystack-dev/woodpecker](https://github.com/readystack-dev/woodpecker) |
 | [WordPress](https://readystack.dev/products/wordpress) | [`7.1.5-CE-ubuntu24.04-r13`](https://github.com/readystack-dev/wordpress/releases/tag/7.1.5-CE-ubuntu24.04-r13) | A (94%), 2026-12-12 | [readystack-dev/wordpress](https://github.com/readystack-dev/wordpress) |
 | [Zabbix](https://readystack.dev/products/zabbix) | [`7.4.16-CE-ubuntu24.04-r8`](https://github.com/readystack-dev/zabbix/releases/tag/7.4.16-CE-ubuntu24.04-r8) | A (94%), 2026-12-04 | [readystack-dev/zabbix](https://github.com/readystack-dev/zabbix) |
-| [ZITADEL](https://readystack.dev/products/zitadel) | [`v4.21.0-CE-ubuntu24.04-r2`](https://github.com/readystack-dev/zitadel/releases/tag/v4.21.0-CE-ubuntu24.04-r2) | A (94%), 2026-12-09 | [readystack-dev/zitadel](https://github.com/readystack-dev/zitadel) |
+| [ZITADEL](https://readystack.dev/products/zitadel) | [`v4.21.0-CE-ubuntu24.04-r3`](https://github.com/readystack-dev/zitadel/releases/tag/v4.21.0-CE-ubuntu24.04-r3) | A (94%), 2026-12-16 | [readystack-dev/zitadel](https://github.com/readystack-dev/zitadel) |
 
 103 products. The current grade of each release, measured again every day, is on its product page.
 
